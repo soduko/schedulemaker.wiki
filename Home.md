@@ -2,7 +2,7 @@ Welcome to the schedulemaker wiki!
 
 This wiki includes:
 
-Installation
+[Installation]
 
 App flow
 
