@@ -8,3 +8,7 @@
 
 
 Link to (my) fork with nginx and postgres changes.
+
+Sources:
+[1](https://github.com/ComputerScienceHouse/schedulemaker/issues/56)
+[2](https://github.com/ComputerScienceHouse/schedulemaker/blob/master/readme.md)
