@@ -1,13 +1,16 @@
-# Resources:
+## Resources:
 * https://en.wikibooks.org/wiki/Converting_MySQL_to_PostgreSQL
 * https://wiki.postgresql.org/wiki/Things_to_find_out_about_when_moving_from_MySQL_to_PostgreSQL
 
 
 For UNSIGNED either use CHECK in db or remember to check input from front end.
 
-What I changed in the .sql files:-
+## What I changed in the .sql files:-
 
 MySQL -> Postgres
-___
+
 INT AUTO_INCREMENT -> SERIAL
+
+TINYINT -> SMALLINT
+
 
