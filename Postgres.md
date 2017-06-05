@@ -1,4 +1,4 @@
-#Resources:
+# Resources:
 * https://en.wikibooks.org/wiki/Converting_MySQL_to_PostgreSQL
 * https://wiki.postgresql.org/wiki/Things_to_find_out_about_when_moving_from_MySQL_to_PostgreSQL
 
