@@ -1,2 +1,0 @@
-MySQL|Postgres
-AUTO_INCREMENT | SERIAL
