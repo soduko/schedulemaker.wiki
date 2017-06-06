@@ -6,6 +6,8 @@
 1. Run `npm install` and `npm run-script build` at project root directory.
 1. Success!
 
+Note: I have not been able to get it to start with js elements.
+
 
 Link to (my) fork with nginx and postgres changes.
 
